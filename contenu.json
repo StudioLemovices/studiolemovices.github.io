@@ -919,6 +919,73 @@
           "es": "Para ponerlo en pie en la entrada, su diagonal se calculó al centímetro."
         }
       }
+    },
+    {
+      "slug": "living-room-juglans-nidus",
+      "famille": "interiors",
+      "nom": {
+        "fr": "Salon Juglans Nidus",
+        "en": "Living Room Juglans Nidus",
+        "es": "Salón Juglans Nidus"
+      },
+      "sous_titre": {
+        "fr": "Le nid tranquille",
+        "en": "The Quiet Nest",
+        "es": "El nido tranquilo"
+      },
+      "matieres": {
+        "fr": "Noyer américain · laiton · éclairage LED",
+        "en": "American walnut · brass · LED lighting",
+        "es": "Nogal americano · latón · iluminación LED"
+      },
+      "texte": {
+        "fr": "Un coin en U, blanc et froid, que personne ne savait habiter. Habillé sur mesure de noyer américain, il est devenu le cœur du salon : bibliothèque, étagères, encadrement de fenêtre, poteau habillé. Du laiton aux jonctions, des lumières cachées sous les étagères.",
+        "en": "A U-shaped corner, white and cold, that nobody knew how to live in. Dressed to measure in American walnut, it has become the heart of the living room: a bookcase, shelves, a window frame, a clad post. Brass at the joints, lights hidden under the shelves.",
+        "es": "Un rincón en U, blanco y frío, que nadie sabía cómo habitar. Revestido a medida de nogal americano, se ha convertido en el corazón del salón: una librería, estantes, el marco de una ventana, un poste revestido. Latón en las uniones, luces ocultas bajo los estantes."
+      },
+      "photos": [
+        "pieces/living-room-juglans-nidus/01-ensemble.jpg",
+        "pieces/living-room-juglans-nidus/02-detail.jpg",
+        "pieces/living-room-juglans-nidus/03-fenetre.jpg"
+      ],
+      "making_of": "making-of/living-room-juglans-nidus/",
+      "legendes": {
+        "01": {
+          "fr": "Le même espace, avant. Même la chaise avait l'air de s'ennuyer.",
+          "en": "The same space, before. Even the chair looked bored.",
+          "es": "El mismo espacio, antes. Hasta la silla parecía aburrirse."
+        },
+        "02": {
+          "fr": "Un nid, au début, c'est surtout des copeaux.",
+          "en": "A nest, at first, is mostly shavings.",
+          "es": "Un nido, al principio, es sobre todo virutas."
+        },
+        "03": {
+          "fr": "Du scotch bleu, le serre-joint le plus doux de l'atelier. Chaque bord de noyer est posé à la main, un par un.",
+          "en": "Blue tape, the gentlest clamp in the workshop. Every walnut edge is laid by hand, one by one.",
+          "es": "Cinta azul, la abrazadera más suave del taller. Cada canto de nogal se coloca a mano, uno a uno."
+        },
+        "04": {
+          "fr": "Pour juger une teinte, rien ne vaut la lumière du jour. Alors l'atelier sort sur le trottoir.",
+          "en": "To judge a colour, nothing beats daylight. So the workshop steps out onto the pavement.",
+          "es": "Para juzgar un color, nada como la luz del día. Así que el taller sale a la acera."
+        },
+        "05": {
+          "fr": "Le laiton, meilleur ami du noyer. Depuis, ils ne se quittent plus.",
+          "en": "Brass, walnut's best friend. They've been inseparable ever since.",
+          "es": "El latón, el mejor amigo del nogal. Desde entonces no se separan."
+        },
+        "06": {
+          "fr": "Le nid, version chantier. Le canapé a quand même emménagé en premier.",
+          "en": "The nest, building-site edition. The sofa still moved in first.",
+          "es": "El nido, versión obra. El sofá se instaló el primero, aun así."
+        },
+        "07": {
+          "fr": "Dernière pièce du puzzle. Le prochain à s'installer ici viendra pour une sieste.",
+          "en": "Last piece of the puzzle. The next one to settle in here will come for a nap.",
+          "es": "La última pieza del puzle. El próximo en instalarse aquí vendrá a echar una siesta."
+        }
+      }
     }
   ],
   "making_of": {
