@@ -663,3 +663,47 @@ ES : En el taller, tenía todo de una escalera. Nadie intentó subir.
 — Shoe Cabinet Quercus Angusta › atelier 03
 FR : Pour le redresser dans l'entrée, sa diagonale a été calculée au centimètre près.
 ES : Para ponerlo en pie en la entrada, su diagonal se calculó al centímetro.
+
+— Living Room Juglans Nidus › nom
+FR : Salon Juglans Nidus
+ES : Salón Juglans Nidus
+
+— Living Room Juglans Nidus › sous_titre
+FR : Le nid tranquille
+ES : El nido tranquilo
+
+— Living Room Juglans Nidus › matieres
+FR : Noyer américain · laiton · éclairage LED
+ES : Nogal americano · latón · iluminación LED
+
+— Living Room Juglans Nidus › texte
+FR : Un coin en U, blanc et froid, que personne ne savait habiter. Habillé sur mesure de noyer américain, il est devenu le cœur du salon : bibliothèque, étagères, encadrement de fenêtre, poteau habillé. Du laiton aux jonctions, des lumières cachées sous les étagères.
+ES : Un rincón en U, blanco y frío, que nadie sabía cómo habitar. Revestido a medida de nogal americano, se ha convertido en el corazón del salón: una librería, estantes, el marco de una ventana, un poste revestido. Latón en las uniones, luces ocultas bajo los estantes.
+
+— Living Room Juglans Nidus › atelier 01
+FR : Le même espace, avant. Même la chaise avait l'air de s'ennuyer.
+ES : El mismo espacio, antes. Hasta la silla parecía aburrirse.
+
+— Living Room Juglans Nidus › atelier 02
+FR : Un nid, au début, c'est surtout des copeaux.
+ES : Un nido, al principio, es sobre todo virutas.
+
+— Living Room Juglans Nidus › atelier 03
+FR : Du scotch bleu, le serre-joint le plus doux de l'atelier. Chaque bord de noyer est posé à la main, un par un.
+ES : Cinta azul, la abrazadera más suave del taller. Cada canto de nogal se coloca a mano, uno a uno.
+
+— Living Room Juglans Nidus › atelier 04
+FR : Pour juger une teinte, rien ne vaut la lumière du jour. Alors l'atelier sort sur le trottoir.
+ES : Para juzgar un color, nada como la luz del día. Así que el taller sale a la acera.
+
+— Living Room Juglans Nidus › atelier 05
+FR : Le laiton, meilleur ami du noyer. Depuis, ils ne se quittent plus.
+ES : El latón, el mejor amigo del nogal. Desde entonces no se separan.
+
+— Living Room Juglans Nidus › atelier 06
+FR : Le nid, version chantier. Le canapé a quand même emménagé en premier.
+ES : El nido, versión obra. El sofá se instaló el primero, aun así.
+
+— Living Room Juglans Nidus › atelier 07
+FR : Dernière pièce du puzzle. Le prochain à s'installer ici viendra pour une sieste.
+ES : La última pieza del puzle. El próximo en instalarse aquí vendrá a echar una siesta.
