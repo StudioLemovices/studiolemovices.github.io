@@ -265,11 +265,13 @@
   function fillStrip(row) {
     probe(row.dataset.dir).then((list) => {
       if (!row.isConnected) return;
-      if (!list.length) return;
+      if (!list.length) { row.hidden = true; return; }
+      row.hidden = false;
+      $('.count', row).textContent = String(list.length).padStart(2, '0');
       const name = row.dataset.name;
       const all = pieceView._photos.concat(list);        // ordre de la visionneuse
       const legends = all.map((src, k) => (k < pieceView._photos.length ? '' : legendOf(row.dataset.slug, src)));
-      $('.mo-strip', row).insertAdjacentHTML('beforeend', list.map((src, k) => {
+      $('.mo-strip', row).innerHTML = ( list.map((src, k) => {
         const g = pieceView._photos.length + k;
         return `
         <button class="mo-item${isSketch(src) ? ' sketch' : ''}" type="button" data-i="${g}" aria-label="${esc(name)} ${g + 1}/${all.length}">
@@ -306,11 +308,13 @@
             <button class="fiche-photo" type="button" data-i="0" aria-label="${esc(t(p.nom))} 1/${p.photos.length}">
               <img src="${esc(p.photos[0])}" alt="${esc(t(p.nom))}" fetchpriority="high" decoding="async" width="1500" height="2000">
             </button>
-            <div class="mo-row" data-slug="${esc(p.slug)}" data-dir="${esc(moDir(p))}" data-name="${esc(t(p.nom))}"${p.photos.length > 1 || p.making_of ? '' : ' hidden'}>
-              <div class="mo-strip">${p.photos.slice(1).map((src, k) => `
-                <button class="mo-item" type="button" data-i="${k + 1}" aria-label="${esc(t(p.nom))} ${k + 2}/${p.photos.length}">
-                  <img src="${esc(src)}" alt="${esc(t(p.nom))}" loading="lazy" decoding="async" width="800" height="1000">
-                </button>`).join('')}</div>
+            ${p.photos.length > 1 ? `<div class="mo-strip fiche-extra">${p.photos.slice(1).map((src, k) => `
+              <button class="mo-item" type="button" data-i="${k + 1}" aria-label="${esc(t(p.nom))} ${k + 2}/${p.photos.length}">
+                <img src="${esc(src)}" alt="${esc(t(p.nom))}" loading="lazy" decoding="async" width="800" height="1000">
+              </button>`).join('')}</div>` : ''}
+            <div class="mo-row" data-slug="${esc(p.slug)}" data-dir="${esc(moDir(p))}" data-name="${esc(t(p.nom))}"${p.making_of ? '' : ' hidden'}>
+              <div class="mo-head"><h3>${esc(t(C.making_of.titre))}</h3><span class="count"></span></div>
+              <div class="mo-strip"></div>
             </div>
           </div>
           <div class="fiche-info">

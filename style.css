@@ -255,6 +255,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* ---------- Rangée « À l'atelier » (making-of) de la page d'une pièce ---------- */
 .mo-row { margin-top: clamp(28px, 4vw, 48px); }
+.fiche-extra { margin-top: clamp(8px, 1vw, 14px); }
 .mo-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 18px; }
 .mo-head h3 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(17px, 1.6vw, 22px); letter-spacing: .16em; text-transform: uppercase; }
 .mo-head .count { color: var(--muted); font-size: 12px; letter-spacing: .2em; }
@@ -418,7 +419,8 @@ body.lb-open .site-header { visibility: hidden; }
   .fiche-photo { order: 2; margin-top: clamp(12px, 1.6vw, 24px); }
   .fiche-photo[data-i="0"] { margin-top: 32px; }
   .fiche-info > .fiche-mat { margin-top: 32px; }
-  .mo-row { order: 4; min-width: 0; max-width: 100%; }
+  .mo-row, .fiche-extra { order: 4; min-width: 0; max-width: 100%; }
+  .fiche-extra { margin-top: 32px; }
 }
 @media (max-width: 760px) {
   :root { --header-h: 56px; }
