@@ -267,15 +267,19 @@
       if (!row.isConnected) return;
       if (!list.length) { row.hidden = true; return; }
       row.hidden = false;
-      const name = row.dataset.name;
-      const legends = list.map((src) => legendOf(row.dataset.slug, src));
       $('.count', row).textContent = String(list.length).padStart(2, '0');
-      $('.mo-strip', row).innerHTML = list.map((src, k) => `
-        <button class="mo-item${isSketch(src) ? ' sketch' : ''}" type="button" data-i="${k}" aria-label="${esc(name)} ${k + 1}/${list.length}">
-          <img src="${esc(src)}" alt="${esc(legends[k] || name)}" loading="lazy" decoding="async" ${isSketch(src) ? 'width="1600" height="1000"' : 'width="800" height="1000"'}>
-        </button>`).join('');
-      row._photos = list;
-      row._legends = legends;
+      const name = row.dataset.name;
+      const all = pieceView._photos.concat(list);        // ordre de la visionneuse
+      const legends = all.map((src, k) => (k < pieceView._photos.length ? '' : legendOf(row.dataset.slug, src)));
+      $('.mo-strip', row).innerHTML = ( list.map((src, k) => {
+        const g = pieceView._photos.length + k;
+        return `
+        <button class="mo-item${isSketch(src) ? ' sketch' : ''}" type="button" data-i="${g}" aria-label="${esc(name)} ${g + 1}/${all.length}">
+          <img src="${esc(src)}" alt="${esc(legends[g] || name)}" loading="lazy" decoding="async" ${isSketch(src) ? 'width="1600" height="1000"' : 'width="800" height="1000"'}>
+        </button>`;
+      }).join(''));
+      pieceView._all = all;
+      pieceView._legends = legends;
     });
   }
 
@@ -301,10 +305,13 @@
       <article class="fiche wrap">
         <div class="fiche-grid">
           <div class="fiche-photos">
-            ${p.photos.map((src, k) => `
-              <button class="fiche-photo" type="button" data-i="${k}" aria-label="${esc(t(p.nom))} ${k + 1}/${p.photos.length}">
-                <img src="${esc(src)}" alt="${esc(t(p.nom))}" ${k ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async" width="1500" height="2000">
-              </button>`).join('')}
+            <button class="fiche-photo" type="button" data-i="0" aria-label="${esc(t(p.nom))} 1/${p.photos.length}">
+              <img src="${esc(p.photos[0])}" alt="${esc(t(p.nom))}" fetchpriority="high" decoding="async" width="1500" height="2000">
+            </button>
+            ${p.photos.length > 1 ? `<div class="mo-strip fiche-extra">${p.photos.slice(1).map((src, k) => `
+              <button class="mo-item" type="button" data-i="${k + 1}" aria-label="${esc(t(p.nom))} ${k + 2}/${p.photos.length}">
+                <img src="${esc(src)}" alt="${esc(t(p.nom))}" loading="lazy" decoding="async" width="800" height="1000">
+              </button>`).join('')}</div>` : ''}
             <div class="mo-row" data-slug="${esc(p.slug)}" data-dir="${esc(moDir(p))}" data-name="${esc(t(p.nom))}"${p.making_of ? '' : ' hidden'}>
               <div class="mo-head"><h3>${esc(t(C.making_of.titre))}</h3><span class="count"></span></div>
               <div class="mo-strip"></div>
@@ -339,10 +346,12 @@
       };
       if (img.complete && img.naturalWidth) mark(); else img.addEventListener('load', mark, { once: true });
     });
-    const mo = $('.mo-row', pieceView);
-    if (mo) fillStrip(mo);
     pieceView._photos = p.photos;
+    pieceView._all = p.photos;
+    pieceView._legends = [];
     pieceView._name = t(p.nom);
+    const mo = $('.mo-row', pieceView);
+    if (mo && p.making_of) fillStrip(mo);
     document.title = `${t(p.nom)} · ${C.nom}`;
   }
 
@@ -543,7 +552,7 @@
     if (back) { e.preventDefault(); backHome(null); return; }
 
     const mo = e.target.closest('.mo-item');
-    if (mo) { const row = mo.closest('.mo-row'); openLB(row._photos, +mo.dataset.i, row.dataset.name, row._legends); return; }
+    if (mo) { openLB(pieceView._all, +mo.dataset.i, pieceView._name, pieceView._legends); return; }
 
     const fp = e.target.closest('.fiche-photo');
     if (fp) { openLB(pieceView._photos, +fp.dataset.i, pieceView._name); return; }

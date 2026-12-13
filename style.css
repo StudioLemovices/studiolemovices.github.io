@@ -255,21 +255,19 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* ---------- Rangée « À l'atelier » (making-of) de la page d'une pièce ---------- */
 .mo-row { margin-top: clamp(28px, 4vw, 48px); }
+.fiche-extra { margin-top: clamp(8px, 1vw, 14px); }
 .mo-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 18px; }
 .mo-head h3 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(17px, 1.6vw, 22px); letter-spacing: .16em; text-transform: uppercase; }
 .mo-head .count { color: var(--muted); font-size: 12px; letter-spacing: .2em; }
 .mo-strip {
-  display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
-  padding: 0 0 10px;
-  scrollbar-width: thin; scrollbar-color: var(--field) transparent;
-  -webkit-overflow-scrolling: touch;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(8px, 1vw, 14px);
 }
-.mo-item { flex: 0 0 auto; scroll-snap-align: start; overflow: hidden; background: var(--soft); }
-.mo-item img { height: clamp(150px, 16vw, 220px); width: calc(clamp(150px, 16vw, 220px) * .8); max-width: none; object-fit: cover; transition: transform 1.2s var(--ease); }
+.mo-item { display: block; min-width: 0; aspect-ratio: 4 / 5; overflow: hidden; background: var(--soft); cursor: zoom-in; }
+.mo-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
 /* dessin 00.jpg : image entière, à sa largeur naturelle, sur le papier du site
    (le fond des fichiers 00.jpg est déjà au crème du site, #F6F3EE) */
-.mo-item.sketch { background: var(--paper); }
-.mo-item.sketch img { width: auto; object-fit: contain; }
+.mo-item.sketch { grid-column: span 2; aspect-ratio: auto; background: var(--paper); } /* dessin : sur deux colonnes */
+.mo-item.sketch img { height: auto; object-fit: contain; }
 
 /* ---------- Méthode ---------- */
 .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(36px, 3vw, 44px) clamp(16px, 2vw, 32px); grid-template-columns: repeat(4, 1fr); }
@@ -421,7 +419,8 @@ body.lb-open .site-header { visibility: hidden; }
   .fiche-photo { order: 2; margin-top: clamp(12px, 1.6vw, 24px); }
   .fiche-photo[data-i="0"] { margin-top: 32px; }
   .fiche-info > .fiche-mat { margin-top: 32px; }
-  .mo-row { order: 4; min-width: 0; max-width: 100%; }
+  .mo-row, .fiche-extra { order: 4; min-width: 0; max-width: 100%; }
+  .fiche-extra { margin-top: 32px; }
 }
 @media (max-width: 760px) {
   :root { --header-h: 56px; }
@@ -460,5 +459,5 @@ body.lb-open .site-header { visibility: hidden; }
 /* Mode sombre : chaque dessin 00.jpg posé comme une feuille de papier */
 @media (prefers-color-scheme: dark) {
   .mo-item.sketch { background: var(--sheet); padding: 8px; box-shadow: 0 2px 10px rgba(0,0,0,.28); }
-  .mo-item.sketch img { height: calc(clamp(150px, 16vw, 220px) - 16px); }
+  .mo-item.sketch img { height: auto; }
 }
