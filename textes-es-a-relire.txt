@@ -645,8 +645,8 @@ FR : Lumière étroite
 ES : Luz estrecha
 
 — Shoe Cabinet Quercus Angusta › matieres
-FR : Chêne massif · MDF chêne · miroir · éclairage LED
-ES : Roble macizo · MDF de roble · espejo · iluminación LED
+FR : Chêne · miroir · éclairage LED
+ES : Roble · espejo · iluminación LED
 
 — Shoe Cabinet Quercus Angusta › texte
 FR : Vingt centimètres de profondeur, c'est moins qu'une chaussure. Ce recoin de l'entrée demandait un meuble dessiné pour lui seul, avec chaque hauteur pensée pour ceux qui vivent là, jusqu'au miroir. Le chêne est verni pour tenir face aux allées et venues.
