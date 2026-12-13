@@ -707,3 +707,43 @@ ES : El nido, versión obra. El sofá se instaló el primero, aun así.
 — Living Room Juglans Nidus › atelier 07
 FR : Dernière pièce du puzzle. Le prochain à s'installer ici viendra pour une sieste.
 ES : La última pieza del puzle. El próximo en instalarse aquí vendrá a echar una siesta.
+
+— Bench Juglans Gemina › nom
+FR : Banc Juglans Gemina
+ES : Banco Juglans Gemina
+
+— Bench Juglans Gemina › sous_titre
+FR : Côte à côte
+ES : Uno al lado del otro
+
+— Bench Juglans Gemina › matieres
+FR : Noyer massif
+ES : Nogal macizo
+
+— Bench Juglans Gemina › texte
+FR : Un banc d'entrée de 1,90 m : quatre places, et plus personne ne lace ses chaussures à cloche-pied. Le dessin du banc Aguacate, étiré pour un couloir. À chaque bout, deux pieds jumeaux tirés de la même planche, et la structure prise entre eux. Le noyer garde sa part sauvage : les nœuds sont restés.
+ES : Un banco de entrada de 1,90 m: cuatro plazas, y nadie vuelve a atarse los zapatos a la pata coja. El diseño del banco Aguacate, alargado para un pasillo. En cada extremo, dos patas gemelas sacadas de la misma tabla, con la estructura sujeta entre ellas. El nogal conserva su lado salvaje: los nudos se han quedado.
+
+— Bench Juglans Gemina › atelier 01
+FR : Avant : gris, poussiéreux, pas franchement photogénique. Le noyer a le sens du suspense.
+ES : Antes: gris, polvoriento, no precisamente fotogénico. El nogal sabe crear suspense.
+
+— Bench Juglans Gemina › atelier 02
+FR : Cinq planches de noyer, choisies pour leurs contrastes plutôt que pour leur ressemblance.
+ES : Cinco tablas de nogal, elegidas por sus contrastes más que por su parecido.
+
+— Bench Juglans Gemina › atelier 03
+FR : Taillés dans la même planche. Séparés à la naissance, réunis au montage.
+ES : Cortadas de la misma tabla. Separadas al nacer, reunidas en el montaje.
+
+— Bench Juglans Gemina › atelier 04
+FR : Une nuit sous les serre-joints. Le seul moment où l'atelier est vraiment silencieux.
+ES : Una noche bajo los sargentos. El único momento en que el taller está realmente en silencio.
+
+— Bench Juglans Gemina › atelier 05
+FR : Premier coup de chiffon huilé : le moment où l'on se dit que, finalement, ça valait le coup.
+ES : Primera pasada del trapo con aceite: el momento en que uno se dice que, al final, valía la pena.
+
+— Bench Juglans Gemina › atelier 06
+FR : Prêt à quitter l'atelier.
+ES : Listo para salir del taller.
