@@ -45,22 +45,8 @@
   },
   "familles": [
     {
-      "id": "dining",
-      "num": "01",
-      "nom": {
-        "fr": "Salle à manger",
-        "en": "Dining",
-        "es": "Comedor"
-      },
-      "bois": {
-        "fr": "Chêne",
-        "en": "Oak",
-        "es": "Roble"
-      }
-    },
-    {
       "id": "living",
-      "num": "02",
+      "num": "01",
       "nom": {
         "fr": "Salon",
         "en": "Living",
@@ -73,8 +59,36 @@
       }
     },
     {
-      "id": "working",
+      "id": "interiors",
+      "num": "02",
+      "nom": {
+        "fr": "Intérieurs",
+        "en": "Interiors",
+        "es": "Interiores"
+      },
+      "bois": {
+        "fr": "Chêne",
+        "en": "Oak",
+        "es": "Roble"
+      }
+    },
+    {
+      "id": "dining",
       "num": "03",
+      "nom": {
+        "fr": "Salle à manger",
+        "en": "Dining",
+        "es": "Comedor"
+      },
+      "bois": {
+        "fr": "Chêne",
+        "en": "Oak",
+        "es": "Roble"
+      }
+    },
+    {
+      "id": "working",
+      "num": "04",
       "nom": {
         "fr": "Bureau",
         "en": "Working",
@@ -88,7 +102,7 @@
     },
     {
       "id": "chess",
-      "num": "04",
+      "num": "05",
       "nom": {
         "fr": "Échecs",
         "en": "Chess",
@@ -99,23 +113,250 @@
         "en": "Cherry",
         "es": "Cerezo"
       }
-    },
-    {
-      "id": "interiors",
-      "num": "05",
-      "nom": {
-        "fr": "Intérieurs",
-        "en": "Interiors",
-        "es": "Interiores"
-      },
-      "bois": {
-        "fr": "Chêne",
-        "en": "Oak",
-        "es": "Roble"
-      }
     }
   ],
   "pieces": [
+    {
+      "slug": "credenza-confluencia",
+      "famille": "living",
+      "nom": {
+        "fr": "Enfilade Confluencia",
+        "en": "Credenza Confluencia",
+        "es": "Aparador Confluencia"
+      },
+      "sous_titre": {
+        "fr": "Paysage intérieur",
+        "en": "Inner landscape",
+        "es": "Paisaje interior"
+      },
+      "matieres": {
+        "fr": "Noyer américain · olivier · laiton",
+        "en": "American walnut · olive · brass",
+        "es": "Nogal americano · olivo · latón"
+      },
+      "texte": {
+        "fr": "Une ligne de noyer américain, calme et droite. Au centre, l'olivier garde ses rives naturelles ; un filet de laiton les tient en ligne. Six mois de dessin, deux ans d'atelier.",
+        "en": "A calm, straight line of American walnut. At its heart, olive boards keep their natural edges; a brass inlay holds them in line. Six months of drawing, two years in the workshop.",
+        "es": "Una línea de nogal americano, serena y recta. En el centro, el olivo conserva sus cantos naturales; un filete de latón los mantiene en línea. Seis meses de dibujo, dos años de taller."
+      },
+      "vignette": "pieces/credenza-confluencia/00-vignette.jpg",
+      "photos": [
+        "pieces/credenza-confluencia/01-ensemble.jpg",
+        "pieces/credenza-confluencia/02-detail.jpg"
+      ],
+      "making_of": "making-of/credenza-confluencia/",
+      "legendes": {
+        "00": {
+          "fr": "Six mois de dessin, deux ans d'atelier",
+          "en": "Six months of drawing, two years in the workshop",
+          "es": "Seis meses de dibujo, dos años de taller"
+        },
+        "01": {
+          "fr": "Une palette d'olivier, et le projet a basculé",
+          "en": "A pallet of olive, and the project changed course",
+          "es": "Un palé de olivo, y el proyecto cambió de rumbo"
+        },
+        "02": {
+          "fr": "Un Pollock qui attend son menuisier",
+          "en": "A Pollock waiting for its woodworker",
+          "es": "Un Pollock que espera a su ebanista"
+        },
+        "03": {
+          "fr": "Premier jour de neige à l'atelier, en plein été",
+          "en": "First snow at the workshop, in midsummer",
+          "es": "Primer día de nieve en el taller, en pleno verano"
+        },
+        "04": {
+          "fr": "Le chaos de la coulée s'efface",
+          "en": "The chaos of the pour fades away",
+          "es": "El caos del vertido se desvanece"
+        },
+        "05": {
+          "fr": "Chaque tiroir, chaque porte aura un morceau du même paysage",
+          "en": "Every drawer, every door gets a piece of the same landscape",
+          "es": "Cada cajón, cada puerta tendrá un trozo del mismo paisaje"
+        },
+        "06": {
+          "fr": "Des pieds arrondis pour adoucir la ligne droite du noyer",
+          "en": "Rounded legs to soften the straight walnut line",
+          "es": "Patas redondeadas para suavizar la línea recta del nogal"
+        },
+        "07": {
+          "fr": "Le noyer et l'olivier dialoguent, avant la finition",
+          "en": "Walnut and olive in conversation, before the finish",
+          "es": "El nogal y el olivo dialogan, antes del acabado"
+        }
+      }
+    },
+    {
+      "slug": "table-prunus-gyra",
+      "famille": "living",
+      "nom": {
+        "fr": "Table Prunus Gyra",
+        "en": "Table Prunus Gyra",
+        "es": "Mesa Prunus Gyra"
+      },
+      "sous_titre": {
+        "fr": "Le quart de tour",
+        "en": "Turning Point",
+        "es": "El cuarto de vuelta"
+      },
+      "matieres": {
+        "fr": "Merisier massif · quartzite Avocado",
+        "en": "Solid cherry · Avocado quartzite",
+        "es": "Cerezo macizo · cuarcita Avocado"
+      },
+      "texte": {
+        "fr": "La pierre vient de la même plaque de quartzite Avocado que la Table Quercus Aguacate, celle qui a tout commencé. Un couple est venu la voir et ne l'a plus quittée des yeux. Il ne restait qu'à lui dessiner des pieds. Une table basse en merisier massif. À chaque angle, le pied a pivoté d'un quart de tour : large d'un côté, fin de l'autre. On en fait le tour, et la table change de visage. Dessous, une tablette de merisier accueille livres et objets.",
+        "en": "The stone comes from the same slab of Avocado quartzite as the Quercus Aguacate table, the one that started it all. A couple came to see it and couldn't take their eyes off it. All that was left was to draw it some legs. A solid cherry coffee table. At each corner, the leg has turned a quarter turn: wide on one side, slim on the other. Walk around it, and the table changes its face. Below, a cherry shelf holds books and objects.",
+        "es": "La piedra procede de la misma placa de cuarcita Avocado que la Mesa Quercus Aguacate, la que lo empezó todo. Una pareja vino a verla y ya no pudo apartar la vista de ella. Solo faltaba dibujarle unas patas. Una mesa baja de cerezo macizo. En cada esquina, la pata ha girado un cuarto de vuelta: ancha por un lado, fina por el otro. Al rodearla, la mesa cambia de rostro. Debajo, una repisa de cerezo acoge libros y objetos."
+      },
+      "photos": [
+        "pieces/table-prunus-gyra/01-ensemble.jpg",
+        "pieces/table-prunus-gyra/02-detail.jpg"
+      ],
+      "making_of": "making-of/table-prunus-gyra/",
+      "legendes": {
+        "01": {
+          "fr": "Un passage au rabot, et le fil se met à onduler sous la lumière.",
+          "en": "One pass of the planer, and the grain starts to ripple in the light.",
+          "es": "Una pasada de cepillo, y la veta empieza a ondular bajo la luz."
+        },
+        "02": {
+          "fr": "Tout le merisier de la table tient sur un coin d'établi. Reste à le mettre debout.",
+          "en": "The whole cherry table fits on a corner of the bench. Now it just has to stand up.",
+          "es": "Todo el cerezo de la mesa cabe en una esquina del banco de trabajo. Solo falta ponerlo en pie."
+        },
+        "03": {
+          "fr": "Les lames de la tablette cherchent leur place. Le fil doit passer d'une planche à l'autre sans se casser.",
+          "en": "The shelf boards look for their place. The grain has to run from one board to the next without a break.",
+          "es": "Las tablas de la repisa buscan su sitio. La veta debe pasar de una tabla a otra sin romperse."
+        },
+        "04": {
+          "fr": "Un premier montage à blanc. Juste pour voir si tout le monde s'entend.",
+          "en": "A first dry fit. Just to see if everyone gets along.",
+          "es": "Un primer montaje en seco. Solo para ver si todos se llevan bien."
+        },
+        "05": {
+          "fr": "La dernière couche d'huile est appliquée. La pierre, elle, attend depuis le début.",
+          "en": "The last coat of oil is on. The stone has been waiting since the start.",
+          "es": "La última capa de aceite ya está aplicada. La piedra, en cambio, espera desde el principio."
+        }
+      }
+    },
+    {
+      "slug": "shoe-cabinet-quercus-angusta",
+      "famille": "interiors",
+      "nom": {
+        "fr": "Meuble à chaussures Quercus Angusta",
+        "en": "Shoe Cabinet Quercus Angusta",
+        "es": "Zapatero Quercus Angusta"
+      },
+      "sous_titre": {
+        "fr": "Lumière étroite",
+        "en": "Narrow Light",
+        "es": "Luz estrecha"
+      },
+      "matieres": {
+        "fr": "Panneaux de chêne récupérés · miroir · éclairage LED",
+        "en": "Reclaimed oak panels · mirror · LED lighting",
+        "es": "Paneles de roble recuperados · espejo · iluminación LED"
+      },
+      "texte": {
+        "fr": "Vingt centimètres de profondeur, c'est moins qu'une chaussure. Ce recoin de l'entrée demandait un meuble dessiné pour lui seul, avec chaque hauteur pensée pour ceux qui vivent là, jusqu'au miroir. Le chêne est verni pour tenir face aux allées et venues.",
+        "en": "Twenty centimetres deep, less than the length of a shoe. This recess in the entrance called for a cabinet drawn for it alone, with every height set for the people who live here, down to the mirror. The oak is varnished to stand up to daily comings and goings.",
+        "es": "Veinte centímetros de fondo, menos que un zapato. Este rincón de la entrada pedía un mueble dibujado solo para él, con cada altura pensada para quienes viven allí, hasta el espejo. El roble está barnizado para resistir el ir y venir de cada día."
+      },
+      "photos": [
+        "pieces/shoe-cabinet-quercus-angusta/01-ensemble.jpg",
+        "pieces/shoe-cabinet-quercus-angusta/02-detail.jpg"
+      ],
+      "making_of": "making-of/shoe-cabinet-quercus-angusta/",
+      "legendes": {
+        "01": {
+          "fr": "Le chêne vient de panneaux récupérés. Pas de seconde chance : il n'y en avait pas d'autres.",
+          "en": "The oak comes from reclaimed panels. No second chance: there were no others.",
+          "es": "El roble procede de paneles recuperados. Sin segunda oportunidad: no había otros."
+        },
+        "02": {
+          "fr": "À l'atelier, il avait tout d'un escalier. Personne n'a essayé de monter.",
+          "en": "In the workshop, it looked just like a staircase. Nobody tried to climb it.",
+          "es": "En el taller, tenía todo de una escalera. Nadie intentó subir."
+        },
+        "03": {
+          "fr": "Pour le redresser dans l'entrée, sa diagonale a été calculée au centimètre près.",
+          "en": "To stand it up in the entrance, its diagonal was worked out to the centimetre.",
+          "es": "Para ponerlo en pie en la entrada, su diagonal se calculó al centímetro."
+        }
+      }
+    },
+    {
+      "slug": "living-room-juglans-nidus",
+      "famille": "interiors",
+      "nom": {
+        "fr": "Salon Juglans Nidus",
+        "en": "Living Room Juglans Nidus",
+        "es": "Salón Juglans Nidus"
+      },
+      "sous_titre": {
+        "fr": "Le nid tranquille",
+        "en": "The Quiet Nest",
+        "es": "El nido tranquilo"
+      },
+      "matieres": {
+        "fr": "Noyer américain · laiton · éclairage LED",
+        "en": "American walnut · brass · LED lighting",
+        "es": "Nogal americano · latón · iluminación LED"
+      },
+      "texte": {
+        "fr": "Un coin en U, blanc et froid, que personne ne savait habiter. Habillé sur mesure de noyer américain, il est devenu le cœur du salon : bibliothèque, étagères, encadrement de fenêtre, poteau habillé. Du laiton aux jonctions, des lumières cachées sous les étagères.",
+        "en": "A U-shaped corner, white and cold, that nobody knew how to live in. Dressed to measure in American walnut, it has become the heart of the living room: a bookcase, shelves, a window frame, a clad post. Brass at the joints, lights hidden under the shelves.",
+        "es": "Un rincón en U, blanco y frío, que nadie sabía cómo habitar. Revestido a medida de nogal americano, se ha convertido en el corazón del salón: una librería, estantes, el marco de una ventana, un poste revestido. Latón en las uniones, luces ocultas bajo los estantes."
+      },
+      "photos": [
+        "pieces/living-room-juglans-nidus/01-ensemble.jpg",
+        "pieces/living-room-juglans-nidus/02-detail.jpg",
+        "pieces/living-room-juglans-nidus/03-fenetre.jpg"
+      ],
+      "making_of": "making-of/living-room-juglans-nidus/",
+      "legendes": {
+        "01": {
+          "fr": "Le même espace, avant. Même la chaise avait l'air de s'ennuyer.",
+          "en": "The same space, before. Even the chair looked bored.",
+          "es": "El mismo espacio, antes. Hasta la silla parecía aburrirse."
+        },
+        "02": {
+          "fr": "Un nid, au début, c'est surtout des copeaux.",
+          "en": "A nest, at first, is mostly shavings.",
+          "es": "Un nido, al principio, es sobre todo virutas."
+        },
+        "03": {
+          "fr": "Du scotch bleu, le serre-joint le plus doux de l'atelier. Chaque bord de noyer est posé à la main, un par un.",
+          "en": "Blue tape, the gentlest clamp in the workshop. Every walnut edge is laid by hand, one by one.",
+          "es": "Cinta azul, la abrazadera más suave del taller. Cada canto de nogal se coloca a mano, uno a uno."
+        },
+        "04": {
+          "fr": "Pour juger une teinte, rien ne vaut la lumière du jour. Alors l'atelier sort sur le trottoir.",
+          "en": "To judge a colour, nothing beats daylight. So the workshop steps out onto the pavement.",
+          "es": "Para juzgar un color, nada como la luz del día. Así que el taller sale a la acera."
+        },
+        "05": {
+          "fr": "Le laiton, meilleur ami du noyer. Depuis, ils ne se quittent plus.",
+          "en": "Brass, walnut's best friend. They've been inseparable ever since.",
+          "es": "El latón, el mejor amigo del nogal. Desde entonces no se separan."
+        },
+        "06": {
+          "fr": "Le nid, version chantier. Le canapé a quand même emménagé en premier.",
+          "en": "The nest, building-site edition. The sofa still moved in first.",
+          "es": "El nido, versión obra. El sofá se instaló el primero, aun así."
+        },
+        "07": {
+          "fr": "Dernière pièce du puzzle. Le prochain à s'installer ici viendra pour une sieste.",
+          "en": "Last piece of the puzzle. The next one to settle in here will come for a nap.",
+          "es": "La última pieza del puzle. El próximo en instalarse aquí vendrá a echar una siesta."
+        }
+      }
+    },
     {
       "slug": "table-quercus-aguacate",
       "famille": "dining",
@@ -232,6 +473,68 @@
           "fr": "Les rayons du chêne de quartier, le bois des Arts & Crafts",
           "en": "Quarter-sawn rays, the wood of Arts & Crafts",
           "es": "Los radios del roble cortado al cuarto, la madera del Arts & Crafts"
+        }
+      }
+    },
+    {
+      "slug": "bench-juglans-gemina",
+      "famille": "dining",
+      "nom": {
+        "fr": "Banc Juglans Gemina",
+        "en": "Bench Juglans Gemina",
+        "es": "Banco Juglans Gemina"
+      },
+      "sous_titre": {
+        "fr": "Côte à côte",
+        "en": "Side by side",
+        "es": "Uno al lado del otro"
+      },
+      "matieres": {
+        "fr": "Noyer massif",
+        "en": "Solid walnut",
+        "es": "Nogal macizo"
+      },
+      "texte": {
+        "fr": "Un banc d'entrée de 1,90 m : quatre places, et plus personne ne lace ses chaussures à cloche-pied. Le dessin du banc Aguacate, étiré pour un couloir. À chaque bout, deux pieds jumeaux tirés de la même planche, et la structure prise entre eux. Le noyer garde sa part sauvage : les nœuds sont restés.",
+        "en": "An entryway bench, 1.90 m long: four seats, and nobody ties their shoes hopping on one foot anymore. The Aguacate bench's drawing, stretched for a hallway. At each end, twin legs cut from the same board, with the structure held between them. The walnut keeps its wild side: the knots stayed.",
+        "es": "Un banco de entrada de 1,90 m: cuatro plazas, y nadie vuelve a atarse los zapatos a la pata coja. El diseño del banco Aguacate, alargado para un pasillo. En cada extremo, dos patas gemelas sacadas de la misma tabla, con la estructura sujeta entre ellas. El nogal conserva su lado salvaje: los nudos se han quedado."
+      },
+      "photos": [
+        "pieces/bench-juglans-gemina/01-ensemble.jpg",
+        "pieces/bench-juglans-gemina/02-detail.jpg",
+        "pieces/bench-juglans-gemina/03-plateau.jpg"
+      ],
+      "making_of": "making-of/bench-juglans-gemina/",
+      "legendes": {
+        "01": {
+          "fr": "Avant : gris, poussiéreux, pas franchement photogénique. Le noyer a le sens du suspense.",
+          "en": "Before: grey, dusty, not exactly photogenic. Walnut has a flair for suspense.",
+          "es": "Antes: gris, polvoriento, no precisamente fotogénico. El nogal sabe crear suspense."
+        },
+        "02": {
+          "fr": "Cinq planches de noyer, choisies pour leurs contrastes plutôt que pour leur ressemblance.",
+          "en": "Five walnut boards, chosen for their contrasts rather than their likeness.",
+          "es": "Cinco tablas de nogal, elegidas por sus contrastes más que por su parecido."
+        },
+        "03": {
+          "fr": "Taillés dans la même planche. Séparés à la naissance, réunis au montage.",
+          "en": "Cut from the same board. Separated at birth, reunited at assembly.",
+          "es": "Cortadas de la misma tabla. Separadas al nacer, reunidas en el montaje."
+        },
+        "04": {
+          "fr": "Une nuit sous les serre-joints. Le seul moment où l'atelier est vraiment silencieux.",
+          "en": "A night in the clamps. The only time the workshop is truly quiet.",
+          "es": "Una noche bajo los sargentos. El único momento en que el taller está realmente en silencio."
+        },
+        "05": {
+          "fr": "Premier coup de chiffon huilé : le moment où l'on se dit que, finalement, ça valait le coup.",
+          "en": "First pass of the oily rag: the moment you decide it was all worth it.",
+          "es": "Primera pasada del trapo con aceite: el momento en que uno se dice que, al final, valía la pena."
+        },
+        "06": {
+          "fr": "Prêt à quitter l'atelier.",
+          "en": "Ready to leave the workshop.",
+          "es": "Listo para salir del taller."
         }
       }
     },
@@ -521,134 +824,6 @@
       }
     },
     {
-      "slug": "credenza-confluencia",
-      "famille": "living",
-      "nom": {
-        "fr": "Enfilade Confluencia",
-        "en": "Credenza Confluencia",
-        "es": "Aparador Confluencia"
-      },
-      "sous_titre": {
-        "fr": "Paysage intérieur",
-        "en": "Inner landscape",
-        "es": "Paisaje interior"
-      },
-      "matieres": {
-        "fr": "Noyer américain · olivier · laiton",
-        "en": "American walnut · olive · brass",
-        "es": "Nogal americano · olivo · latón"
-      },
-      "texte": {
-        "fr": "Une ligne de noyer américain, calme et droite. Au centre, l'olivier garde ses rives naturelles ; un filet de laiton les tient en ligne. Six mois de dessin, deux ans d'atelier.",
-        "en": "A calm, straight line of American walnut. At its heart, olive boards keep their natural edges; a brass inlay holds them in line. Six months of drawing, two years in the workshop.",
-        "es": "Una línea de nogal americano, serena y recta. En el centro, el olivo conserva sus cantos naturales; un filete de latón los mantiene en línea. Seis meses de dibujo, dos años de taller."
-      },
-      "vignette": "pieces/credenza-confluencia/00-vignette.jpg",
-      "photos": [
-        "pieces/credenza-confluencia/01-ensemble.jpg",
-        "pieces/credenza-confluencia/02-detail.jpg"
-      ],
-      "making_of": "making-of/credenza-confluencia/",
-      "legendes": {
-        "00": {
-          "fr": "Six mois de dessin, deux ans d'atelier",
-          "en": "Six months of drawing, two years in the workshop",
-          "es": "Seis meses de dibujo, dos años de taller"
-        },
-        "01": {
-          "fr": "Une palette d'olivier, et le projet a basculé",
-          "en": "A pallet of olive, and the project changed course",
-          "es": "Un palé de olivo, y el proyecto cambió de rumbo"
-        },
-        "02": {
-          "fr": "Un Pollock qui attend son menuisier",
-          "en": "A Pollock waiting for its woodworker",
-          "es": "Un Pollock que espera a su ebanista"
-        },
-        "03": {
-          "fr": "Premier jour de neige à l'atelier, en plein été",
-          "en": "First snow at the workshop, in midsummer",
-          "es": "Primer día de nieve en el taller, en pleno verano"
-        },
-        "04": {
-          "fr": "Le chaos de la coulée s'efface",
-          "en": "The chaos of the pour fades away",
-          "es": "El caos del vertido se desvanece"
-        },
-        "05": {
-          "fr": "Chaque tiroir, chaque porte aura un morceau du même paysage",
-          "en": "Every drawer, every door gets a piece of the same landscape",
-          "es": "Cada cajón, cada puerta tendrá un trozo del mismo paisaje"
-        },
-        "06": {
-          "fr": "Des pieds arrondis pour adoucir la ligne droite du noyer",
-          "en": "Rounded legs to soften the straight walnut line",
-          "es": "Patas redondeadas para suavizar la línea recta del nogal"
-        },
-        "07": {
-          "fr": "Le noyer et l'olivier dialoguent, avant la finition",
-          "en": "Walnut and olive in conversation, before the finish",
-          "es": "El nogal y el olivo dialogan, antes del acabado"
-        }
-      }
-    },
-    {
-      "slug": "table-prunus-gyra",
-      "famille": "living",
-      "nom": {
-        "fr": "Table Prunus Gyra",
-        "en": "Table Prunus Gyra",
-        "es": "Mesa Prunus Gyra"
-      },
-      "sous_titre": {
-        "fr": "Le quart de tour",
-        "en": "Turning Point",
-        "es": "El cuarto de vuelta"
-      },
-      "matieres": {
-        "fr": "Merisier massif · quartzite Avocado",
-        "en": "Solid cherry · Avocado quartzite",
-        "es": "Cerezo macizo · cuarcita Avocado"
-      },
-      "texte": {
-        "fr": "La pierre vient de la même plaque de quartzite Avocado que la Table Quercus Aguacate, celle qui a tout commencé. Un couple est venu la voir et ne l'a plus quittée des yeux. Il ne restait qu'à lui dessiner des pieds. Une table basse en merisier massif. À chaque angle, le pied a pivoté d'un quart de tour : large d'un côté, fin de l'autre. On en fait le tour, et la table change de visage. Dessous, une tablette de merisier accueille livres et objets.",
-        "en": "The stone comes from the same slab of Avocado quartzite as the Quercus Aguacate table, the one that started it all. A couple came to see it and couldn't take their eyes off it. All that was left was to draw it some legs. A solid cherry coffee table. At each corner, the leg has turned a quarter turn: wide on one side, slim on the other. Walk around it, and the table changes its face. Below, a cherry shelf holds books and objects.",
-        "es": "La piedra procede de la misma placa de cuarcita Avocado que la Mesa Quercus Aguacate, la que lo empezó todo. Una pareja vino a verla y ya no pudo apartar la vista de ella. Solo faltaba dibujarle unas patas. Una mesa baja de cerezo macizo. En cada esquina, la pata ha girado un cuarto de vuelta: ancha por un lado, fina por el otro. Al rodearla, la mesa cambia de rostro. Debajo, una repisa de cerezo acoge libros y objetos."
-      },
-      "photos": [
-        "pieces/table-prunus-gyra/01-ensemble.jpg",
-        "pieces/table-prunus-gyra/02-detail.jpg"
-      ],
-      "making_of": "making-of/table-prunus-gyra/",
-      "legendes": {
-        "01": {
-          "fr": "Un passage au rabot, et le fil se met à onduler sous la lumière.",
-          "en": "One pass of the planer, and the grain starts to ripple in the light.",
-          "es": "Una pasada de cepillo, y la veta empieza a ondular bajo la luz."
-        },
-        "02": {
-          "fr": "Tout le merisier de la table tient sur un coin d'établi. Reste à le mettre debout.",
-          "en": "The whole cherry table fits on a corner of the bench. Now it just has to stand up.",
-          "es": "Todo el cerezo de la mesa cabe en una esquina del banco de trabajo. Solo falta ponerlo en pie."
-        },
-        "03": {
-          "fr": "Les lames de la tablette cherchent leur place. Le fil doit passer d'une planche à l'autre sans se casser.",
-          "en": "The shelf boards look for their place. The grain has to run from one board to the next without a break.",
-          "es": "Las tablas de la repisa buscan su sitio. La veta debe pasar de una tabla a otra sin romperse."
-        },
-        "04": {
-          "fr": "Un premier montage à blanc. Juste pour voir si tout le monde s'entend.",
-          "en": "A first dry fit. Just to see if everyone gets along.",
-          "es": "Un primer montaje en seco. Solo para ver si todos se llevan bien."
-        },
-        "05": {
-          "fr": "La dernière couche d'huile est appliquée. La pierre, elle, attend depuis le début.",
-          "en": "The last coat of oil is on. The stone has been waiting since the start.",
-          "es": "La última capa de aceite ya está aplicada. La piedra, en cambio, espera desde el principio."
-        }
-      }
-    },
-    {
       "slug": "standing-desk-quercus-memoria",
       "famille": "working",
       "nom": {
@@ -871,119 +1046,6 @@
           "fr": "Le dessous compte aussi. Ici, du chêne ébonisé.",
           "en": "The underside matters too. Here, ebonised oak.",
           "es": "La parte de abajo también cuenta. Aquí, roble ebonizado."
-        }
-      }
-    },
-    {
-      "slug": "shoe-cabinet-quercus-angusta",
-      "famille": "interiors",
-      "nom": {
-        "fr": "Meuble à chaussures Quercus Angusta",
-        "en": "Shoe Cabinet Quercus Angusta",
-        "es": "Zapatero Quercus Angusta"
-      },
-      "sous_titre": {
-        "fr": "Lumière étroite",
-        "en": "Narrow Light",
-        "es": "Luz estrecha"
-      },
-      "matieres": {
-        "fr": "Panneaux de chêne récupérés · miroir · éclairage LED",
-        "en": "Reclaimed oak panels · mirror · LED lighting",
-        "es": "Paneles de roble recuperados · espejo · iluminación LED"
-      },
-      "texte": {
-        "fr": "Vingt centimètres de profondeur, c'est moins qu'une chaussure. Ce recoin de l'entrée demandait un meuble dessiné pour lui seul, avec chaque hauteur pensée pour ceux qui vivent là, jusqu'au miroir. Le chêne est verni pour tenir face aux allées et venues.",
-        "en": "Twenty centimetres deep, less than the length of a shoe. This recess in the entrance called for a cabinet drawn for it alone, with every height set for the people who live here, down to the mirror. The oak is varnished to stand up to daily comings and goings.",
-        "es": "Veinte centímetros de fondo, menos que un zapato. Este rincón de la entrada pedía un mueble dibujado solo para él, con cada altura pensada para quienes viven allí, hasta el espejo. El roble está barnizado para resistir el ir y venir de cada día."
-      },
-      "photos": [
-        "pieces/shoe-cabinet-quercus-angusta/01-ensemble.jpg",
-        "pieces/shoe-cabinet-quercus-angusta/02-detail.jpg"
-      ],
-      "making_of": "making-of/shoe-cabinet-quercus-angusta/",
-      "legendes": {
-        "01": {
-          "fr": "Le chêne vient de panneaux récupérés. Pas de seconde chance : il n'y en avait pas d'autres.",
-          "en": "The oak comes from reclaimed panels. No second chance: there were no others.",
-          "es": "El roble procede de paneles recuperados. Sin segunda oportunidad: no había otros."
-        },
-        "02": {
-          "fr": "À l'atelier, il avait tout d'un escalier. Personne n'a essayé de monter.",
-          "en": "In the workshop, it looked just like a staircase. Nobody tried to climb it.",
-          "es": "En el taller, tenía todo de una escalera. Nadie intentó subir."
-        },
-        "03": {
-          "fr": "Pour le redresser dans l'entrée, sa diagonale a été calculée au centimètre près.",
-          "en": "To stand it up in the entrance, its diagonal was worked out to the centimetre.",
-          "es": "Para ponerlo en pie en la entrada, su diagonal se calculó al centímetro."
-        }
-      }
-    },
-    {
-      "slug": "living-room-juglans-nidus",
-      "famille": "interiors",
-      "nom": {
-        "fr": "Salon Juglans Nidus",
-        "en": "Living Room Juglans Nidus",
-        "es": "Salón Juglans Nidus"
-      },
-      "sous_titre": {
-        "fr": "Le nid tranquille",
-        "en": "The Quiet Nest",
-        "es": "El nido tranquilo"
-      },
-      "matieres": {
-        "fr": "Noyer américain · laiton · éclairage LED",
-        "en": "American walnut · brass · LED lighting",
-        "es": "Nogal americano · latón · iluminación LED"
-      },
-      "texte": {
-        "fr": "Un coin en U, blanc et froid, que personne ne savait habiter. Habillé sur mesure de noyer américain, il est devenu le cœur du salon : bibliothèque, étagères, encadrement de fenêtre, poteau habillé. Du laiton aux jonctions, des lumières cachées sous les étagères.",
-        "en": "A U-shaped corner, white and cold, that nobody knew how to live in. Dressed to measure in American walnut, it has become the heart of the living room: a bookcase, shelves, a window frame, a clad post. Brass at the joints, lights hidden under the shelves.",
-        "es": "Un rincón en U, blanco y frío, que nadie sabía cómo habitar. Revestido a medida de nogal americano, se ha convertido en el corazón del salón: una librería, estantes, el marco de una ventana, un poste revestido. Latón en las uniones, luces ocultas bajo los estantes."
-      },
-      "photos": [
-        "pieces/living-room-juglans-nidus/01-ensemble.jpg",
-        "pieces/living-room-juglans-nidus/02-detail.jpg",
-        "pieces/living-room-juglans-nidus/03-fenetre.jpg"
-      ],
-      "making_of": "making-of/living-room-juglans-nidus/",
-      "legendes": {
-        "01": {
-          "fr": "Le même espace, avant. Même la chaise avait l'air de s'ennuyer.",
-          "en": "The same space, before. Even the chair looked bored.",
-          "es": "El mismo espacio, antes. Hasta la silla parecía aburrirse."
-        },
-        "02": {
-          "fr": "Un nid, au début, c'est surtout des copeaux.",
-          "en": "A nest, at first, is mostly shavings.",
-          "es": "Un nido, al principio, es sobre todo virutas."
-        },
-        "03": {
-          "fr": "Du scotch bleu, le serre-joint le plus doux de l'atelier. Chaque bord de noyer est posé à la main, un par un.",
-          "en": "Blue tape, the gentlest clamp in the workshop. Every walnut edge is laid by hand, one by one.",
-          "es": "Cinta azul, la abrazadera más suave del taller. Cada canto de nogal se coloca a mano, uno a uno."
-        },
-        "04": {
-          "fr": "Pour juger une teinte, rien ne vaut la lumière du jour. Alors l'atelier sort sur le trottoir.",
-          "en": "To judge a colour, nothing beats daylight. So the workshop steps out onto the pavement.",
-          "es": "Para juzgar un color, nada como la luz del día. Así que el taller sale a la acera."
-        },
-        "05": {
-          "fr": "Le laiton, meilleur ami du noyer. Depuis, ils ne se quittent plus.",
-          "en": "Brass, walnut's best friend. They've been inseparable ever since.",
-          "es": "El latón, el mejor amigo del nogal. Desde entonces no se separan."
-        },
-        "06": {
-          "fr": "Le nid, version chantier. Le canapé a quand même emménagé en premier.",
-          "en": "The nest, building-site edition. The sofa still moved in first.",
-          "es": "El nido, versión obra. El sofá se instaló el primero, aun así."
-        },
-        "07": {
-          "fr": "Dernière pièce du puzzle. Le prochain à s'installer ici viendra pour une sieste.",
-          "en": "Last piece of the puzzle. The next one to settle in here will come for a nap.",
-          "es": "La última pieza del puzle. El próximo en instalarse aquí vendrá a echar una siesta."
         }
       }
     }
