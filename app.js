@@ -56,7 +56,12 @@
     header.innerHTML = `
       <a class="brand" href="./" data-goto="accueil">${logo(C.accueil, 30)}<span>${esc(C.nom)}</span></a>
       <nav class="nav" id="nav">
-        <a href="./" data-goto="pieces">${esc(ui('nav_pieces'))}</a>
+        <div class="has-sub">
+          <a href="./" data-goto="pieces">${esc(ui('nav_pieces'))}</a>
+          <ul class="sub">
+            ${C.familles.filter((f) => C.pieces.some((p) => p.famille === f.id)).map((f) => `<li><a href="./" data-goto="famille-${esc(f.id)}">${esc(t(f.nom))}</a></li>`).join('')}
+          </ul>
+        </div>
         <a href="./" data-goto="methode">${esc(ui('nav_methode'))}</a>
         <a href="./" data-goto="a-propos">${esc(ui('nav_a_propos'))}</a>
         <a href="./" data-goto="contact">${esc(ui('nav_contact'))}</a>
